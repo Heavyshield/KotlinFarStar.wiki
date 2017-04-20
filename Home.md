@@ -1,1 +1,1 @@
-![uml FarStar Kotlin](KotlinFarStar/umlKotlin.PNG)Welcome to the KotlinFarStar wiki!
+![uml FarStar Kotlin](Heavyshield/KotlinFarStar/umlKotlin.PNG)Welcome to the KotlinFarStar wiki!
